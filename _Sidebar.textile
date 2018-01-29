@@ -1,2 +1,2 @@
 "Home":https://github.com/NipunaCooray/Oracle/wiki <br>
-"Server-side application [DCS] functional requirements ":https://github.com/NipunaCooray/Oracle/wiki/Server-side-application-%5BDefect-Capturing-System%5D <br>
+"Server-side application [DCS] functional requirements":https://github.com/NipunaCooray/Oracle/wiki/Server-side-application-%5BDefect-Capturing-System%5D <br>
