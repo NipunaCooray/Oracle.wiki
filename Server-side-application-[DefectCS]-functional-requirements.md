@@ -24,10 +24,11 @@ APIs for the mobile application <br>
 API are provided for the mobile application for following requests <br>
 
 1. Get Tab-Machine allocation <br>
-2. Team member login verification <br>
-3. Get planning data for allocated machines for a tab <br>
-4. Get style data needed (Image and area list) <br>
-5. Get defect types <br>
+2. Update firebase token <br>
+3. Team member login verification <br>
+4. Get planning data for allocated machines for a tab <br>
+5. Get style data needed (Image and area list) <br>
+6. Get defect types <br>
 
 APIs for the BOT <br>
 ================ <br>
