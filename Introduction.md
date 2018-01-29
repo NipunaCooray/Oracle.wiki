@@ -4,6 +4,6 @@ In brief main objective of KODAMS is to gather data regard to defects occurred d
 
 KODAMS include three subsytems,
 
-Server side application developed using PHP (Backend)
-Mobile application developed using Android (User front-end)
-BOT developed using Python
+1. Server side application developed using PHP (Backend) <br>
+2. Mobile application developed using Android (User front-end) <br>
+3. BOT developed using Python <br>
