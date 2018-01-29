@@ -1,8 +1,12 @@
 Server side application broad functions are, <br>
 1. Setting up master data <br>
 2. Providing APIs for the mobile application <br>
+3. Providing APIs for the BOT <br>
 
-Master data required for KODAMS are, <br>
+
+Master data setup <br>
+=================<br>
+
 1. Planning data set up (Usually a fortnight plan)<br>
 Plan file is the planned styles and there quantities taken from the Fast React system <br>
 2. Style data set up <br>
@@ -15,6 +19,19 @@ Tabs need to be added with the imei number <br>
 6. Setting up tab-machine allocation <br>
 Under one tab there will be multiple machines and need to setup tab-machine allocation <br>
 
+APIs for the mobile application <br>
+===============================<br>
+API are provided for the mobile application for following requests <br>
+
+1. Get Tab-Machine allocation <br>
+2. Team member login verification <br>
+3. Get planning data for allocated machines for a tab <br>
+4. Get style data needed (Image and area list) <br>
+5. Get defect types <br>
+
+APIs for the BOT <br>
+================ <br>
+1. Add piece out information <br>
 
 
 
