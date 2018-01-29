@@ -21,14 +21,24 @@ Under one tab there will be multiple machines and need to setup tab-machine allo
 
 APIs for the mobile application <br>
 ===============================<br>
-API are provided for the mobile application for following requests <br>
 
+APIs are provided for the mobile application for following requests <br>
+
+Initial requests <br>
 1. Get Tab-Machine allocation <br>
 2. Update firebase token <br>
 3. Team member login verification <br>
-4. Get planning data for allocated machines for a tab <br>
+4. Get planning data for allocated machines for a tab [plan status='ongoing' or next 'incomplete'] <br>
 5. Get style data needed (Image and area list) <br>
 6. Get defect types <br>
+
+Adding defects <br>
+7. Add defects and update knitted/rework/reject quantities <br>
+8. Get planning data (When a plan is finished) and change plan status <br>
+
+QC editing added defects <br>
+9. Get added defects <br>
+10. Edit defects and update knitted/rework/reject quantities <br>
 
 APIs for the BOT <br>
 ================ <br>
