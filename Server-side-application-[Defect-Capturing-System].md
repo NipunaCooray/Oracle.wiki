@@ -1,4 +1,4 @@
-##  Server side application broad functions are, <br>
+Server side application broad functions are, <br>
 1. Setting up master data <br>
 2. Providing APIs for the mobile application <br>
 
